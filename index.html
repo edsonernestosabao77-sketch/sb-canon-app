@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <title>SB Canon App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="SB Canon App">
+          <span class="brand-mark">SB</span>
+          <span>Canon</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="nav-item active" href="#overview" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10M9 19.5v-6h6v6"/></svg>
+            Visão geral
+          </a>
+          <a class="nav-item" href="#projects">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v12h-17zM7 7.5V5h10v2.5M3.5 12h17"/></svg>
+            Projetos
+          </a>
+          <a class="nav-item" href="#teams">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5c0-2.2-1.8-4-4-4H7c-2.2 0-4 1.8-4 4V20M9.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM17 11.5a3 3 0 1 0 0-6M17 15c2.2 0 4 1.8 4 4v1"/></svg>
+            Equipe
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="profile" type="button" aria-label="Abrir menu do perfil">
+            <span class="avatar">ES</span>
+            <span class="profile-copy">
+              <strong>Edson Sabão</strong>
+              <small>Workspace</small>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main" id="overview">
+        <header class="topbar">
+          <button class="menu-button" type="button" aria-label="Abrir menu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <div>
+            <p class="eyebrow">SB CANON</p>
+            <h1>Visão geral</h1>
+          </div>
+          <button class="primary-button" id="new-project" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            Novo projeto
+          </button>
+        </header>
+
+        <section class="stats" aria-label="Estatísticas">
+          <article class="stat-card">
+            <div class="stat-icon lavender">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v12h-17zM7 7.5V5h10v2.5M3.5 12h17"/></svg>
+            </div>
+            <div>
+              <span>Projetos ativos</span>
+              <strong>8</strong>
+            </div>
+            <small class="trend positive">+12%</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5c0-2.2-1.8-4-4-4H7c-2.2 0-4 1.8-4 4V20M9.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM17 11.5a3 3 0 1 0 0-6M17 15c2.2 0 4 1.8 4 4v1"/></svg>
+            </div>
+            <div>
+              <span>Membros</span>
+              <strong>24</strong>
+            </div>
+            <small class="trend positive">+4</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon mint">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14v17H5zM8.5 8H16M8.5 12H16M8.5 16H12"/></svg>
+            </div>
+            <div>
+              <span>Tarefas concluídas</span>
+              <strong>64</strong>
+            </div>
+            <small class="trend positive">+18%</small>
+          </article>
+        </section>
+
+        <section class="content-grid" id="projects">
+          <article class="panel projects-panel">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">EM ANDAMENTO</p>
+                <h2>Projetos recentes</h2>
+              </div>
+              <button class="text-button" type="button">Ver todos</button>
+            </div>
+            <div class="project-list">
+              <button class="project-row" type="button">
+                <span class="project-icon coral">CC</span>
+                <span class="project-info">
+                  <strong>Campanha Canon</strong>
+                  <small>Branding · atualizado hoje</small>
+                </span>
+                <span class="progress-wrap">
+                  <span class="progress-label"><b>75%</b></span>
+                  <span class="progress"><i style="width:75%"></i></span>
+                </span>
+              </button>
+              <button class="project-row" type="button">
+                <span class="project-icon violet">AX</span>
+                <span class="project-info">
+                  <strong>App Experience</strong>
+                  <small>Produto · atualizado ontem</small>
+                </span>
+                <span class="progress-wrap">
+                  <span class="progress-label"><b>48%</b></span>
+                  <span class="progress"><i style="width:48%"></i></span>
+                </span>
+              </button>
+              <button class="project-row" type="button">
+                <span class="project-icon green">LM</span>
+                <span class="project-info">
+                  <strong>Lançamento Mobile</strong>
+                  <small>Marketing · há 2 dias</small>
+                </span>
+                <span class="progress-wrap">
+                  <span class="progress-label"><b>92%</b></span>
+                  <span class="progress"><i style="width:92%"></i></span>
+                </span>
+              </button>
+            </div>
+          </article>
+
+          <article class="panel activity-panel" id="teams">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">ÚLTIMAS ATUALIZAÇÕES</p>
+                <h2>Atividade</h2>
+              </div>
+            </div>
+            <div class="activity-list">
+              <div class="activity-item">
+                <span class="avatar small coral-bg">MC</span>
+                <p><strong>Marina Costa</strong> concluiu uma tarefa<small>Há 12 minutos</small></p>
+              </div>
+              <div class="activity-item">
+                <span class="avatar small blue-bg">RL</span>
+                <p><strong>Rafael Lima</strong> comentou no projeto<small>Há 36 minutos</small></p>
+              </div>
+              <div class="activity-item">
+                <span class="avatar small green-bg">JA</span>
+                <p><strong>Juliana Alves</strong> criou um projeto<small>Há 2 horas</small></p>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="project-dialog">
+      <form method="dialog" id="project-form">
+        <div class="dialog-header">
+          <div>
+            <p class="eyebrow">NOVO PROJETO</p>
+            <h2>Criar projeto</h2>
+          </div>
+          <button class="icon-button" value="cancel" aria-label="Fechar">×</button>
+        </div>
+        <label>
+          Nome do projeto
+          <input name="name" required placeholder="Ex: Campanha 2026" />
+        </label>
+        <label>
+          Categoria
+          <select name="category">
+            <option>Branding</option>
+            <option>Produto</option>
+            <option>Marketing</option>
+          </select>
+        </label>
+        <div class="dialog-actions">
+          <button class="secondary-button" value="cancel" type="submit">Cancelar</button>
+          <button class="primary-button" value="default" type="submit">Criar projeto</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
